@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28fbdd2468d5f744ebf25cb96a2b3104, type: 3}
+  m_Name: Theme_snow
+  m_EditorClassIdentifier: Assembly-CSharp::MarbleRace.Scenery.TrackTheme
+  id: snow
+  displayName: "Karl\u0131 Zirve"
+  skyMaterial: {fileID: 2100000, guid: ea9b97d5190088f4393112659838dd39, type: 2}
+  horizon: {r: 0.88, g: 0.92, b: 0.97, a: 1}
+  fogColor: {r: 0.88, g: 0.92, b: 0.97, a: 1}
+  fogNear: 0.55
+  fogFar: 1.5
+  sunColor: {r: 1, g: 0.97, b: 0.95, a: 1}
+  sunIntensity: 1.15
+  sunEuler: {x: 40, y: -40, z: 0}
+  ambientSky: {r: 0.82, g: 0.87, b: 0.97, a: 1}
+  ambientEquator: {r: 0.72, g: 0.76, b: 0.86, a: 1}
+  ambientGround: {r: 0.6, g: 0.62, b: 0.72, a: 1}
+  ground: {fileID: 2100000, guid: f6a689a7d04513f4f96832066d1ca97b, type: 2}
+  water: {fileID: 0}
+  waterFrom: -1
+  stripes: []
+  mountain: {fileID: 2100000, guid: 8cf1e1b262166bc438d072d3959e5905, type: 2}
+  mountainCap: {fileID: 2100000, guid: e5713d841331ae24fa9319d6b3ca5180, type: 2}
+  mountains: 12
+  mountainHeight: {x: 4.5, y: 8}
+  cloud: {fileID: 2100000, guid: dcf92641fdf2ed44d965f1bcd1918041, type: 2}
+  clouds: 5
+  decor:
+  - name: pines
+    prefabs:
+    - {fileID: 7236638591843379613, guid: c9894ab0ff5653748a7bb9212a0ccc85, type: 3}
+    - {fileID: 7515502203589984032, guid: a6d40c791d9130d4c94b442d368ef960, type: 3}
+    - {fileID: 5215442086096952661, guid: ffec55a394084b94bbe83abfd36549ef, type: 3}
+    layout: 0
+    density: 0.5
+    scale: {x: 2, y: 3.6}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.6
+    castShadows: 1
+  - name: xmas
+    prefabs:
+    - {fileID: 7115650145897892159, guid: e812e9be06cd26e4fb18b2c6d7be227b, type: 3}
+    layout: 0
+    density: 0.03
+    scale: {x: 2.4, y: 2.8}
+    depth: {x: 0.05, y: 0.6}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.8
+    castShadows: 1
+  - name: snowmen
+    prefabs:
+    - {fileID: 8156414143940425078, guid: 586f37d3a9a141548881005a499fa447, type: 3}
+    - {fileID: 5871071703053635302, guid: 7494bf13455fc1442bbba454ee648804, type: 3}
+    - {fileID: 6069860961809466197, guid: 92d828e4615b56848a4a8fa2711c42fe, type: 3}
+    - {fileID: 1670277149933595295, guid: 59da85d9194018d40af1f0dbeb06872b, type: 3}
+    - {fileID: 1157040816036449936, guid: 5ed8afce6b85c1c4ab1108549b55f873, type: 3}
+    layout: 0
+    density: 0.08
+    scale: {x: 0.6, y: 1.1}
+    depth: {x: 0, y: 0.6}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 1
+    castShadows: 1
+  - name: rocks
+    prefabs:
+    - {fileID: 4612424144998683376, guid: 6676ffb025b2a9d43a98557b9f0ebf6d, type: 3}
+    - {fileID: 6157792031405430811, guid: f238cf35b9307d94e82f5128c48b3b20, type: 3}
+    - {fileID: 252506498964559500, guid: ce810d74874ab624387c122641ff2960, type: 3}
+    layout: 0
+    density: 0.15
+    scale: {x: 0.4, y: 0.9}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 1.2
+    castShadows: 1
+  - name: drifts
+    prefabs:
+    - {fileID: 7476486480749805207, guid: ea419a43f67dc0f448ee026d2e513445, type: 3}
+    - {fileID: 5800032264858994152, guid: 553867c9185d37949bc7ab815f00ae65, type: 3}
+    - {fileID: 4071381061362979776, guid: 6eec8fd4a4e2c7c4fa82e8baea50e9d2, type: 3}
+    layout: 0
+    density: 0.3
+    scale: {x: 0.3, y: 0.6}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 1
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 1
+    castShadows: 0
+  - name: presents
+    prefabs:
+    - {fileID: 4169703787937647538, guid: 22eaac06f207cfe4fb4bc5ad503bb612, type: 3}
+    - {fileID: 2427562716531742105, guid: 353e945219c75b14587f72c0eecdc7b4, type: 3}
+    - {fileID: 3671754712474558162, guid: 6f1a72c8fefdda54999177e051c3a8c3, type: 3}
+    - {fileID: 6238970351047693979, guid: eaae67dd4249acc45baf0886afbb4e3f, type: 3}
+    layout: 0
+    density: 0.06
+    scale: {x: 0.25, y: 0.4}
+    depth: {x: 0, y: 0.4}
+    rowGap: 4
+    front: 1
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.6
+    castShadows: 1
+  weather: 1
+  weatherMaterial: {fileID: 2100000, guid: 5387721b37c73a446864be7b8d042193, type: 2}
+  weatherColor: {r: 1, g: 1, b: 1, a: 0.9}
+  weatherRate: 70

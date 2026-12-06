@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a94cb713dcaa6c84a8ff09b00d4d5b15, type: 3}
+  m_Name: MarbleIconLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::MarbleRace.Data.MarbleIconLibrary
+  icons:
+  - id: star
+    displayName: "Y\u0131ld\u0131z"
+    texture: {fileID: 2800000, guid: 0fb9bb6ba3e8c6949b67687a07d86a3c, type: 3}
+  - id: heart
+    displayName: Kalp
+    texture: {fileID: 2800000, guid: e65ff54d6cc0f9242bddf2a0e3ad2734, type: 3}
+  - id: bolt
+    displayName: "\u015Eim\u015Fek"
+    texture: {fileID: 2800000, guid: 4ef4eb931954fec4eaa089e16412c20e, type: 3}
+  - id: crown
+    displayName: "Ta\xE7"
+    texture: {fileID: 2800000, guid: b521b22a741c7d743a77bb00344354e9, type: 3}
+  - id: moon
+    displayName: Ay
+    texture: {fileID: 2800000, guid: b1283581dd21cde4ab7b7e105b781cb8, type: 3}
+  - id: diamond
+    displayName: Elmas
+    texture: {fileID: 2800000, guid: 052daa94afa74da439a2ae4b3bc1e07e, type: 3}
+  - id: sun
+    displayName: "G\xFCne\u015F"
+    texture: {fileID: 2800000, guid: 0b7950e03f39a6a4ca1c1920111dcad0, type: 3}
+  - id: drop
+    displayName: Damla
+    texture: {fileID: 2800000, guid: 3ef6d17e8d8e8144084af4dee46cc7d9, type: 3}
+  - id: smile
+    displayName: "G\xFClen Y\xFCz"
+    texture: {fileID: 2800000, guid: b5dc8b2d53eb8a5478079cce8fad3f48, type: 3}
+  - id: paw
+    displayName: Pati
+    texture: {fileID: 2800000, guid: 3763c489339fb3144812a15353387f32, type: 3}
+  - id: flag
+    displayName: Bayrak
+    texture: {fileID: 2800000, guid: 118edb1bd1134a54fbdfabed36dfeab2, type: 3}
+  - id: target
+    displayName: Hedef
+    texture: {fileID: 2800000, guid: 67fef05dc749ee14fbf399f8560ed0cf, type: 3}
+  digitAtlas: {fileID: 2800000, guid: 523fb9bb0ea8c3b449401a1dd6858e63, type: 3}

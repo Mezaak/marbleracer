@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28fbdd2468d5f744ebf25cb96a2b3104, type: 3}
+  m_Name: Theme_desert
+  m_EditorClassIdentifier: Assembly-CSharp::MarbleRace.Scenery.TrackTheme
+  id: desert
+  displayName: "\xC7\xF6l Vadisi"
+  skyMaterial: {fileID: 2100000, guid: c25b91ba93540b548abd694dd2731582, type: 2}
+  horizon: {r: 0.98, g: 0.86, b: 0.66, a: 1}
+  fogColor: {r: 0.98, g: 0.86, b: 0.66, a: 1}
+  fogNear: 0.55
+  fogFar: 1.5
+  sunColor: {r: 1, g: 0.9, b: 0.75, a: 1}
+  sunIntensity: 1.35
+  sunEuler: {x: 55, y: -20, z: 0}
+  ambientSky: {r: 0.95, g: 0.85, b: 0.75, a: 1}
+  ambientEquator: {r: 0.85, g: 0.7, b: 0.55, a: 1}
+  ambientGround: {r: 0.6, g: 0.45, b: 0.35, a: 1}
+  ground: {fileID: 2100000, guid: 13a4b511fd9a20d498c9b0709a92876d, type: 2}
+  water: {fileID: 0}
+  waterFrom: -1
+  stripes: []
+  mountain: {fileID: 2100000, guid: b6bc5a1ae5bc73d47831efb8a2b37770, type: 2}
+  mountainCap: {fileID: 0}
+  mountains: 10
+  mountainHeight: {x: 2.5, y: 5}
+  cloud: {fileID: 2100000, guid: dcf92641fdf2ed44d965f1bcd1918041, type: 2}
+  clouds: 2
+  decor:
+  - name: cactus
+    prefabs:
+    - {fileID: 1963876123163861108, guid: 053002176c2e00249b4ed370056d3717, type: 3}
+    - {fileID: 7529930182851612275, guid: 6c2531a577e0afa4a98cdd4c475faa4d, type: 3}
+    layout: 0
+    density: 0.3
+    scale: {x: 1.1, y: 2.3}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.8
+    castShadows: 1
+  - name: spires
+    prefabs:
+    - {fileID: 1960140010792284862, guid: 2cf0cc5a3f5d4704ea2b52622b987e4e, type: 3}
+    - {fileID: 2146546947252719907, guid: 50d6d71d83e34554db3f331b3f447cc4, type: 3}
+    - {fileID: 980292337400966148, guid: 5511a56945fea464d83880b08ac049a3, type: 3}
+    - {fileID: 3612127262362408886, guid: 3a9904eefb44d2243bbe210c48509438, type: 3}
+    - {fileID: 2605130839767415402, guid: 0587930d713de684eb9842dd614282ca, type: 3}
+    - {fileID: 6210268263065934276, guid: e0b4255ca034d46438ad3ec2d540325f, type: 3}
+    - {fileID: 2272850505085875000, guid: 229df86aaa50f744db490516c24340fd, type: 3}
+    - {fileID: 4902122429633316607, guid: aa1b744889988d44da43c1a4a586a594, type: 3}
+    - {fileID: 6999779949902089565, guid: c3063b57c1e985a4798eb012983a47c1, type: 3}
+    - {fileID: 8400892794343163190, guid: 75b8183c0b4528a4bb586c8680e6fc9b, type: 3}
+    layout: 0
+    density: 0.1
+    scale: {x: 1.4, y: 3.2}
+    depth: {x: 0.15, y: 1}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 1.4
+    castShadows: 1
+  - name: ruins
+    prefabs:
+    - {fileID: 2084991948152986538, guid: 4c1e0ed3d0d6f284db20cd8fd91d1ccd, type: 3}
+    - {fileID: 5254323190745275465, guid: 68af01db9f746d44491964885032c202, type: 3}
+    - {fileID: 8009262105244301589, guid: 5b7e1f998fbdc744686eaea1b46abae2, type: 3}
+    - {fileID: 4608469949868591520, guid: 2b8cc44b5f02bb14497d920f93ec75fc, type: 3}
+    - {fileID: 6374143725770156651, guid: 0e2730de1b4d7df4ea47aaf6b572f243, type: 3}
+    layout: 0
+    density: 0.02
+    scale: {x: 1.2, y: 2.6}
+    depth: {x: 0.1, y: 0.9}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 1.4
+    castShadows: 1
+  - name: sandrocks
+    prefabs:
+    - {fileID: 7496504567790000212, guid: 8ba9274b215b44b49ae769d24e2c30d5, type: 3}
+    - {fileID: 7698140360988499526, guid: 27b6b5907e6b68e4f81591f48e1644df, type: 3}
+    - {fileID: 7129077044765982880, guid: 899643a30092ecc4c92ff95385b74e5b, type: 3}
+    layout: 0
+    density: 0.25
+    scale: {x: 0.4, y: 0.9}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 1
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 1
+    castShadows: 1
+  - name: scrub
+    prefabs:
+    - {fileID: 9100032045927869060, guid: 6e28f6ee6314f484b87aa74021c6ca50, type: 3}
+    - {fileID: 3693470534476840755, guid: 815c12fe7a916a345803f861abff51a7, type: 3}
+    layout: 0
+    density: 0.4
+    scale: {x: 0.25, y: 0.45}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 1
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.8
+    castShadows: 0
+  weather: 2
+  weatherMaterial: {fileID: 2100000, guid: 5387721b37c73a446864be7b8d042193, type: 2}
+  weatherColor: {r: 0.98, g: 0.85, b: 0.62, a: 0.6}
+  weatherRate: 30

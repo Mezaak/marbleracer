@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1369aa8f43972b14e9889277e32e8d0b, type: 3}
+  m_Name: TPD_slant-a
+  m_EditorClassIdentifier: Assembly-CSharp::MarbleRace.Data.TrackPieceDefinition
+  id: slant-a
+  displayName: "E\u011Fim A"
+  category: 0
+  prefab: {fileID: 2915348965587316496, guid: 8ed347dfd1ed24747bc63dbed3658940, type: 3}
+  icon: {fileID: 2800000, guid: c682343a4aca62c4cb3f217112af74c7, type: 3}
+  flipMode: 1
+  freeAspect: 0
+  minScale: 0.5
+  maxScale: 3
+  unique: 0

@@ -1,0 +1,153 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28fbdd2468d5f744ebf25cb96a2b3104, type: 3}
+  m_Name: Theme_meadow
+  m_EditorClassIdentifier: Assembly-CSharp::MarbleRace.Scenery.TrackTheme
+  id: meadow
+  displayName: "G\xFCne\u015Fli \xC7ay\u0131r"
+  skyMaterial: {fileID: 2100000, guid: 16925491b55e66a4bb7c6857ff81b062, type: 2}
+  horizon: {r: 0.8, g: 0.9, b: 0.98, a: 1}
+  fogColor: {r: 0.8, g: 0.9, b: 0.98, a: 1}
+  fogNear: 0.55
+  fogFar: 1.5
+  sunColor: {r: 1, g: 0.97, b: 0.9, a: 1}
+  sunIntensity: 1.25
+  sunEuler: {x: 50, y: -30, z: 0}
+  ambientSky: {r: 0.75, g: 0.82, b: 0.95, a: 1}
+  ambientEquator: {r: 0.62, g: 0.7, b: 0.62, a: 1}
+  ambientGround: {r: 0.4, g: 0.45, b: 0.3, a: 1}
+  ground: {fileID: 2100000, guid: bf92c23c1ac243c4fb910739f32e8554, type: 2}
+  water: {fileID: 0}
+  waterFrom: -1
+  stripes: []
+  mountain: {fileID: 2100000, guid: 54e65a2fee5bdb74ea3436ff7914b8c5, type: 2}
+  mountainCap: {fileID: 2100000, guid: e5713d841331ae24fa9319d6b3ca5180, type: 2}
+  mountains: 12
+  mountainHeight: {x: 3.5, y: 6.5}
+  cloud: {fileID: 2100000, guid: dcf92641fdf2ed44d965f1bcd1918041, type: 2}
+  clouds: 10
+  decor:
+  - name: trees
+    prefabs:
+    - {fileID: 7588306548112051133, guid: 045304b3153cd9b4eafb74b411e47759, type: 3}
+    - {fileID: 2017383202075202549, guid: 3af786f36080f064eaee72e590d4be14, type: 3}
+    - {fileID: 695491759789660106, guid: 8688d46c17a78e6489674437d6cc4d69, type: 3}
+    - {fileID: 1539894224767288606, guid: fdb2b26b49308f946afbc4d872ec7a90, type: 3}
+    - {fileID: 753425364035089257, guid: b7d95cf820854d14896db35e5cf24d87, type: 3}
+    - {fileID: 3613845860183486439, guid: 73cc964c9a3ef8d459227309f353bdcd, type: 3}
+    - {fileID: 4763723864665215140, guid: bc27e63825d370340b4c0d33ca5283c7, type: 3}
+    layout: 0
+    density: 0.35
+    scale: {x: 1.8, y: 3}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.7
+    castShadows: 1
+  - name: camp
+    prefabs:
+    - {fileID: 4238175527948251887, guid: 77448aee68891b747b570a6ba4aab514, type: 3}
+    - {fileID: 1563333478720412386, guid: 1634a9d8d66250a41b6758b88760ea22, type: 3}
+    - {fileID: 5180058847482023530, guid: 331a7ccdbd6fe7c4eb682a7fcdf23a9d, type: 3}
+    - {fileID: 1606942977349368301, guid: 91114db016fcb0c488f53705c6476274, type: 3}
+    layout: 0
+    density: 0.04
+    scale: {x: 0.6, y: 1.1}
+    depth: {x: 0.1, y: 0.8}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 1.2
+    castShadows: 1
+  - name: bushes
+    prefabs:
+    - {fileID: 946774609037621068, guid: de1c5d1373e4b1e4b9b4a2bf7d1465fd, type: 3}
+    - {fileID: 3746940434003896563, guid: 0e9603822fbda25499a22411cf64c5fb, type: 3}
+    - {fileID: 2370818126095757944, guid: 17758ff96d7e9c7408e8e72c155f5286, type: 3}
+    - {fileID: 6916469368409770675, guid: ebcf603a7a1e74f409d3e4fc7858d82f, type: 3}
+    layout: 0
+    density: 0.6
+    scale: {x: 0.5, y: 0.9}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.8
+    castShadows: 1
+  - name: rocks
+    prefabs:
+    - {fileID: 280731812595117272, guid: 9842aebf6bf193f4c905adae6d62b5af, type: 3}
+    - {fileID: 5725732577531493321, guid: c09ac13a41c70784a808d467487b4c33, type: 3}
+    - {fileID: 2189812608892645951, guid: f0d6b14f02b66714cb2fe302f2f17a75, type: 3}
+    - {fileID: 782453106943031821, guid: e53944f1184a5f241a0e51c847431395, type: 3}
+    - {fileID: 4025548331697793622, guid: 4313e3ab53c34ec4082b1bcce6999f14, type: 3}
+    layout: 0
+    density: 0.2
+    scale: {x: 0.3, y: 0.8}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 1
+    castShadows: 1
+  - name: flowers
+    prefabs:
+    - {fileID: 3138584269559239936, guid: 05786bf908b28b54cb69f714a4c1a433, type: 3}
+    - {fileID: 8714152534810360205, guid: 0c6e8965beb7c6d49b17cff67b14a7ad, type: 3}
+    - {fileID: 3142668143991178358, guid: baf25eceb9b387042ac059d3569fedfb, type: 3}
+    - {fileID: 5293853636726862749, guid: 1f82649ebacf7064da62b641a5c6bacb, type: 3}
+    - {fileID: 7798088717212104440, guid: b9fd3bc3c8804d84a856e1915e55e8f7, type: 3}
+    - {fileID: 3574109486387193820, guid: f66352627cfb70f4898870ae250b83b9, type: 3}
+    - {fileID: 2202843450832167752, guid: c46def0dd8047eb4abcf15dd49a21ab0, type: 3}
+    - {fileID: 5087443281230894782, guid: 9d94521595c470e46b1855a3af9bc5ea, type: 3}
+    - {fileID: 1743599004215890910, guid: 807ba91b8010f7644823595e4bf060ef, type: 3}
+    layout: 0
+    density: 2.2
+    scale: {x: 0.3, y: 0.5}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 1
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.6
+    castShadows: 0
+  - name: grass
+    prefabs:
+    - {fileID: 2734525616097627295, guid: 7d1f58c51dd761840aa43ac08dd35cc6, type: 3}
+    - {fileID: 5369865002176410912, guid: bff0bd843078abb4381924a3b4a13f63, type: 3}
+    - {fileID: 1160731376282004381, guid: 2c79d4915fcf9db4183709dbe453f86e, type: 3}
+    - {fileID: 4837936717149546948, guid: 7b700231524724a4292cd2f7bdc9d4d8, type: 3}
+    layout: 0
+    density: 2.4
+    scale: {x: 0.25, y: 0.45}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 1
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.6
+    castShadows: 0
+  weather: 4
+  weatherMaterial: {fileID: 2100000, guid: 5387721b37c73a446864be7b8d042193, type: 2}
+  weatherColor: {r: 1, g: 0.95, b: 0.6, a: 0.85}
+  weatherRate: 22

@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28fbdd2468d5f744ebf25cb96a2b3104, type: 3}
+  m_Name: Theme_seaside
+  m_EditorClassIdentifier: Assembly-CSharp::MarbleRace.Scenery.TrackTheme
+  id: seaside
+  displayName: "Sahil Ko\u015Fusu"
+  skyMaterial: {fileID: 2100000, guid: 0f37e02d8f63fda408a9baecf271f058, type: 2}
+  horizon: {r: 0.85, g: 0.94, b: 0.99, a: 1}
+  fogColor: {r: 0.85, g: 0.94, b: 0.99, a: 1}
+  fogNear: 0.55
+  fogFar: 1.5
+  sunColor: {r: 1, g: 0.97, b: 0.9, a: 1}
+  sunIntensity: 1.3
+  sunEuler: {x: 50, y: -25, z: 0}
+  ambientSky: {r: 0.75, g: 0.85, b: 0.95, a: 1}
+  ambientEquator: {r: 0.65, g: 0.75, b: 0.75, a: 1}
+  ambientGround: {r: 0.55, g: 0.5, b: 0.4, a: 1}
+  ground: {fileID: 2100000, guid: 3a8a330b1bc4f4744bfe7142427e93f9, type: 2}
+  water: {fileID: 2100000, guid: 0e381b0fe41fbc14a8520e95ae3ce199, type: 2}
+  waterFrom: 0.3
+  stripes: []
+  mountain: {fileID: 2100000, guid: 9026b5135caa32e4984c65574869c882, type: 2}
+  mountainCap: {fileID: 0}
+  mountains: 4
+  mountainHeight: {x: 1.8, y: 3.2}
+  cloud: {fileID: 2100000, guid: dcf92641fdf2ed44d965f1bcd1918041, type: 2}
+  clouds: 9
+  decor:
+  - name: palms
+    prefabs:
+    - {fileID: 3748573311454148028, guid: dc0c6681a39e8da4fb1eeaf693bd6393, type: 3}
+    - {fileID: 8951290835196319558, guid: ac3cec07aaabc904d8567dab76c056a1, type: 3}
+    - {fileID: 8031266732964623815, guid: 0c51e0d4867301c429c8e4765904a098, type: 3}
+    - {fileID: 3200532655923702277, guid: ee1dee2cf655994458be961cc0b7aecf, type: 3}
+    layout: 0
+    density: 0.3
+    scale: {x: 2.2, y: 3.4}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.7
+    castShadows: 1
+  - name: rocks
+    prefabs:
+    - {fileID: 7496504567790000212, guid: 8ba9274b215b44b49ae769d24e2c30d5, type: 3}
+    - {fileID: 7698140360988499526, guid: 27b6b5907e6b68e4f81591f48e1644df, type: 3}
+    - {fileID: 7129077044765982880, guid: 899643a30092ecc4c92ff95385b74e5b, type: 3}
+    - {fileID: 5950890374042985543, guid: bfefbeb0ce0bf124a86178fd1a196305, type: 3}
+    - {fileID: 6268690344870278650, guid: c58d713a6a0d72f49b21492898d4e00d, type: 3}
+    layout: 0
+    density: 0.25
+    scale: {x: 0.4, y: 1}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 1
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 1
+    castShadows: 1
+  - name: loot
+    prefabs:
+    - {fileID: 1718969775093359651, guid: 7fc2ddbb0ab643f47a1be686dfc92cb2, type: 3}
+    - {fileID: 8168192564560535977, guid: d67b9fdece9c8bc41ba3fa9466153a2c, type: 3}
+    - {fileID: 699091178901975224, guid: 76291ac380e004a4abc3013aca599f1c, type: 3}
+    - {fileID: 5358435107029617368, guid: 99fe8d3282532b3419646d508a749986, type: 3}
+    - {fileID: 3415172659318114124, guid: a4ff6dfb1ded40d4495e743866608e50, type: 3}
+    layout: 0
+    density: 0.06
+    scale: {x: 0.3, y: 0.55}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 1
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.7
+    castShadows: 1
+  - name: grass
+    prefabs:
+    - {fileID: 8059101139681710893, guid: bfe1cba298c1e30429cbe4ada9ca866c, type: 3}
+    - {fileID: 3693470534476840755, guid: 815c12fe7a916a345803f861abff51a7, type: 3}
+    - {fileID: 7563752359610550932, guid: b924c815de4bd324988457add868f5a8, type: 3}
+    layout: 0
+    density: 0.35
+    scale: {x: 0.3, y: 0.5}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.8
+    castShadows: 0
+  - name: boats
+    prefabs:
+    - {fileID: 8069357806778581697, guid: fdec6fa2877b9e04fa8c151949b5a8fd, type: 3}
+    - {fileID: 3625208708935907659, guid: 01d866bc6c054964395d6c6d7df32fbf, type: 3}
+    layout: 0
+    density: 0.03
+    scale: {x: 0.6, y: 1}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 0
+    onWater: 1
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 1.5
+    castShadows: 1
+  - name: ships
+    prefabs:
+    - {fileID: 2638245972793166267, guid: ffefbd727d8a20740a230818432cbbc2, type: 3}
+    - {fileID: 2933275547026179845, guid: b8acf2ec71cb18c4da8413094006f8f0, type: 3}
+    - {fileID: 4546859342258446598, guid: 5b869a61e6aa1ba439854284f42774bc, type: 3}
+    - {fileID: 4573201948142871137, guid: 69773084981065b4ab4ec15b6f25512a, type: 3}
+    - {fileID: 3158390629517866355, guid: 4f38bd6dc338de24d83b85620b9ce44c, type: 3}
+    layout: 0
+    density: 0.012
+    scale: {x: 2.6, y: 4.5}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 0
+    onWater: 1
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 4
+    castShadows: 1
+  weather: 0
+  weatherMaterial: {fileID: 0}
+  weatherColor: {r: 1, g: 1, b: 1, a: 1}
+  weatherRate: 40

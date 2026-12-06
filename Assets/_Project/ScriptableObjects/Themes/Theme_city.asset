@@ -1,0 +1,212 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28fbdd2468d5f744ebf25cb96a2b3104, type: 3}
+  m_Name: Theme_city
+  m_EditorClassIdentifier: Assembly-CSharp::MarbleRace.Scenery.TrackTheme
+  id: city
+  displayName: "\u015Eehir Turu"
+  skyMaterial: {fileID: 2100000, guid: b02ced2487e686c409a86a870805d7ad, type: 2}
+  horizon: {r: 0.99, g: 0.76, b: 0.56, a: 1}
+  fogColor: {r: 0.99, g: 0.76, b: 0.56, a: 1}
+  fogNear: 0.55
+  fogFar: 1.5
+  sunColor: {r: 1, g: 0.82, b: 0.62, a: 1}
+  sunIntensity: 1.2
+  sunEuler: {x: 28, y: -50, z: 0}
+  ambientSky: {r: 0.75, g: 0.7, b: 0.88, a: 1}
+  ambientEquator: {r: 0.82, g: 0.66, b: 0.6, a: 1}
+  ambientGround: {r: 0.4, g: 0.38, b: 0.42, a: 1}
+  ground: {fileID: 2100000, guid: b3158aeca6db844479596569c7a9b9f7, type: 2}
+  water: {fileID: 0}
+  waterFrom: -1
+  stripes:
+  - depth: 0
+    width: 2.6
+    material: {fileID: 2100000, guid: 292cad10feabade4d874ae7a86cbc29c, type: 2}
+  - depth: 0
+    width: 1.8
+    material: {fileID: 2100000, guid: f16929a3f94b80a4f91b346505c95925, type: 2}
+  - depth: 0.3
+    width: 2.6
+    material: {fileID: 2100000, guid: 292cad10feabade4d874ae7a86cbc29c, type: 2}
+  - depth: 0.3
+    width: 1.8
+    material: {fileID: 2100000, guid: f16929a3f94b80a4f91b346505c95925, type: 2}
+  - depth: 0.58
+    width: 2.6
+    material: {fileID: 2100000, guid: 292cad10feabade4d874ae7a86cbc29c, type: 2}
+  - depth: 0.58
+    width: 1.8
+    material: {fileID: 2100000, guid: f16929a3f94b80a4f91b346505c95925, type: 2}
+  mountain: {fileID: 0}
+  mountainCap: {fileID: 0}
+  mountains: 0
+  mountainHeight: {x: 6, y: 12}
+  cloud: {fileID: 2100000, guid: 79cd417f7c5579c438580b3cfae25f38, type: 2}
+  clouds: 6
+  decor:
+  - name: lamps
+    prefabs:
+    - {fileID: 3331923410694704403, guid: d96b32cfc60b26540a6a6d9395a9d9f7, type: 3}
+    - {fileID: 4109118102171400974, guid: 5167d0f0e0cfbda4f9ccd483247ff9ea, type: 3}
+    layout: 1
+    density: 3.2
+    scale: {x: 1.2, y: 1.4}
+    depth: {x: 0.04, y: 0.04}
+    rowGap: 10
+    front: 0
+    onWater: 0
+    randomYaw: 0
+    yaw: 180
+    minSpacing: 0.4
+    castShadows: 1
+  - name: houses
+    prefabs:
+    - {fileID: 1311467133839299984, guid: 5d98e92212e9f2d489941a72e6bff6cf, type: 3}
+    - {fileID: 4932349915165006332, guid: e65e60571bd42444d9a88c08ed17370f, type: 3}
+    - {fileID: 294619428007660575, guid: f059b2f343fd47049b7339fd0f61dceb, type: 3}
+    - {fileID: 1092814567555239929, guid: 48625ad476038a248bd290b941985e25, type: 3}
+    - {fileID: 1379089913802629619, guid: 08d0812cf26e1fd4fbe53b4131cb566c, type: 3}
+    - {fileID: 3677552165566639668, guid: 7bd73882b0eccfa4f937fb2fd54d0026, type: 3}
+    - {fileID: 5016984001340451884, guid: 67abcfd2ce800ea4e99d29500d549832, type: 3}
+    - {fileID: 8838579100008364081, guid: bc21714313091a94e85cafe2231ab8ae, type: 3}
+    - {fileID: 6214871142343926976, guid: c00f40f676679e147a0a1e51bbbe1aa3, type: 3}
+    - {fileID: 243371018956735352, guid: 2eabe9474002cb34e87383985a1f67a1, type: 3}
+    - {fileID: 7682233986898392292, guid: c3733211c9fb0474a8d207f444efc905, type: 3}
+    - {fileID: 2298902994894057927, guid: cc93436a27788ef4eb91853af79e4696, type: 3}
+    - {fileID: 7481493193984084839, guid: a89689d7d38e60e4cba8611370af228e, type: 3}
+    - {fileID: 8345564694018982624, guid: 5b085189f60d46e4883399151457e88a, type: 3}
+    - {fileID: 5177499779693102557, guid: 1eac772017629bf4ea42c564e1d1056b, type: 3}
+    - {fileID: 6092125515560617185, guid: 69f771c3583c98346a70b40ae68140cf, type: 3}
+    - {fileID: 8130193847753720314, guid: d787ad1a6f9d48547b34a5ce1999ec17, type: 3}
+    - {fileID: 8591616212610389520, guid: 430a30ab5e402364997388f28fab8f93, type: 3}
+    - {fileID: 5829014475729932730, guid: b0e7d9a7738359942b515e482235e127, type: 3}
+    - {fileID: 6507589243434555493, guid: bacd32d4169db6944bc1d3092e8065af, type: 3}
+    - {fileID: 7619122204645224575, guid: 9a3b5cf68ce4ef941b2d6739220c5a26, type: 3}
+    layout: 1
+    density: 2.4
+    scale: {x: 1.5, y: 2.1}
+    depth: {x: 0.1, y: 0.22}
+    rowGap: 2.6
+    front: 0
+    onWater: 0
+    randomYaw: 0
+    yaw: 180
+    minSpacing: 1.6
+    castShadows: 1
+  - name: shops
+    prefabs:
+    - {fileID: 7347373313293704995, guid: 3e856f0f7bdbfde4b955a32094b4f5b4, type: 3}
+    - {fileID: 7260161630515451064, guid: 6398aa4c635d89941951fb35b25eec7c, type: 3}
+    - {fileID: 3428971662714189659, guid: ecab7b91e5aff6646bce2d33b593c9c7, type: 3}
+    - {fileID: 499648880118911261, guid: 0dc55d1bd71c66c43b26222b89e0ee38, type: 3}
+    - {fileID: 3790820983155577900, guid: 80bb2212ed4c5cb449f0cdca9b6645a2, type: 3}
+    - {fileID: 5427471665421456848, guid: 48c0b2c6533a7c54bab9fe12f0a0c91c, type: 3}
+    - {fileID: 7652771258656115308, guid: e687a59c2aeb0c94cb07f5b3b1d58c27, type: 3}
+    - {fileID: 3679850412261145961, guid: 639174706869d604db2312c5a7335ced, type: 3}
+    - {fileID: 2142263877881539894, guid: 76c69120fb535f54bb6e37f8d564ee15, type: 3}
+    - {fileID: 342739880466960017, guid: 81e10f32197e7b041a34a1abe2a9d92d, type: 3}
+    - {fileID: 6772387857497232135, guid: 3d411174f7308f9498862586d027a72e, type: 3}
+    - {fileID: 1451738242019398447, guid: dafdef2c77ce3a041ab49d3bd21cc353, type: 3}
+    - {fileID: 64498632602803253, guid: 70c1a28cc36bcc64395bdc8b64a3bcf2, type: 3}
+    - {fileID: 5360299961479217757, guid: 310171e1b60912a4bb3b2548d600433b, type: 3}
+    layout: 1
+    density: 2.3
+    scale: {x: 2.4, y: 3.8}
+    depth: {x: 0.38, y: 0.5}
+    rowGap: 2.6
+    front: 0
+    onWater: 0
+    randomYaw: 0
+    yaw: 180
+    minSpacing: 1.6
+    castShadows: 1
+  - name: towers
+    prefabs:
+    - {fileID: 1736856925995876260, guid: 136380435ed221a48a7eba0b2f83824f, type: 3}
+    - {fileID: 2004625965341726821, guid: 1d83a0674d7293540b8ce2a6082ec1be, type: 3}
+    - {fileID: 1471919914653113389, guid: f9d863ccb567341419f5b2bd9967181d, type: 3}
+    - {fileID: 8144392395994338296, guid: 91b3336ffbccede44ac36b490d3a4911, type: 3}
+    - {fileID: 3302163871965167841, guid: 82813a7a0b5a56e47879dde095935880, type: 3}
+    layout: 1
+    density: 2.5
+    scale: {x: 5, y: 9}
+    depth: {x: 0.68, y: 0.8}
+    rowGap: 2.8
+    front: 0
+    onWater: 0
+    randomYaw: 0
+    yaw: 180
+    minSpacing: 1.6
+    castShadows: 1
+  - name: skyline
+    prefabs:
+    - {fileID: 1943672732068744812, guid: 76ccfbc5b4ab4fa4db99c53f70188b43, type: 3}
+    - {fileID: 2991308595538739993, guid: 69801720c6bc37d48a3ad2b1f007dfda, type: 3}
+    - {fileID: 5360355178412427325, guid: 39feb465097dbb347a4ca92bb54bf51a, type: 3}
+    - {fileID: 3703596003646448899, guid: 998caec5a9cc5de46858c919468317e2, type: 3}
+    - {fileID: 4248091792003349276, guid: 9cce7b6e5792309458319db8278a3870, type: 3}
+    - {fileID: 4123370570786201332, guid: 07afed7f4c34a524db844c3f4639ff6f, type: 3}
+    - {fileID: 2118151619821409604, guid: 294e13719f6a4024b9754de43945043a, type: 3}
+    - {fileID: 3029805312391028570, guid: 9fa50ef94ddda284bad24b1ad3732b25, type: 3}
+    - {fileID: 3595655954782026289, guid: c4d3dcba91d8be3498fde9e309fa76f5, type: 3}
+    - {fileID: 1992098429974703446, guid: 4dcdebb2b08a9f14485db4c8eef59c57, type: 3}
+    - {fileID: 5778877885987385281, guid: 998c4d650b06050488bf1174c8f1d40f, type: 3}
+    - {fileID: 611112771858744786, guid: 1a8b0b7a66c07b34b86931ded6c287f8, type: 3}
+    - {fileID: 473239758348034627, guid: 9617983b6620b8f4fb44007d9b513a61, type: 3}
+    - {fileID: 8590057162282427695, guid: a0a8dab7b16d6514685d2046de7ce1c4, type: 3}
+    - {fileID: 1125734031295026022, guid: 130c4d380ab58824385228cce5fc91bd, type: 3}
+    - {fileID: 714963771714344065, guid: 21dcc56331c04904a811dd39283c1287, type: 3}
+    layout: 1
+    density: 2.2
+    scale: {x: 4, y: 8}
+    depth: {x: 0.88, y: 1}
+    rowGap: 2.4
+    front: 0
+    onWater: 0
+    randomYaw: 0
+    yaw: 180
+    minSpacing: 1.4
+    castShadows: 1
+  - name: trees
+    prefabs:
+    - {fileID: 7063420461076436631, guid: f87d95a973f7ad9449cc2182c8ed3c7d, type: 3}
+    - {fileID: 9208405312087446517, guid: 771671fdc68635d479ff682c450c4849, type: 3}
+    layout: 0
+    density: 0.25
+    scale: {x: 1, y: 1.8}
+    depth: {x: 0, y: 0.6}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.8
+    castShadows: 1
+  - name: planters
+    prefabs:
+    - {fileID: 8410832815052212294, guid: 7d8824fe9ecde8c45a43423a585ee25c, type: 3}
+    layout: 0
+    density: 0.08
+    scale: {x: 0.3, y: 0.45}
+    depth: {x: 0, y: 0.3}
+    rowGap: 4
+    front: 1
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.6
+    castShadows: 1
+  weather: 0
+  weatherMaterial: {fileID: 0}
+  weatherColor: {r: 1, g: 1, b: 1, a: 1}
+  weatherRate: 40

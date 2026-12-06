@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1369aa8f43972b14e9889277e32e8d0b, type: 3}
+  m_Name: TPD_straight
+  m_EditorClassIdentifier: Assembly-CSharp::MarbleRace.Data.TrackPieceDefinition
+  id: straight
+  displayName: "D\xFCz"
+  category: 0
+  prefab: {fileID: 5062192666300577472, guid: b6411d29d766ffd48b4d669c2fd34e0d, type: 3}
+  icon: {fileID: 2800000, guid: 16614b7b4212b3e4f8b90a7aabb08be4, type: 3}
+  flipMode: 0
+  freeAspect: 0
+  minScale: 0.5
+  maxScale: 3
+  unique: 0

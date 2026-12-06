@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1369aa8f43972b14e9889277e32e8d0b, type: 3}
+  m_Name: TPD_end-square
+  m_EditorClassIdentifier: Assembly-CSharp::MarbleRace.Data.TrackPieceDefinition
+  id: end-square
+  displayName: "K\xF6\u015Feli U\xE7"
+  category: 2
+  prefab: {fileID: 2726734493754181868, guid: b9e315c3e620727468ccb7be93866c3b, type: 3}
+  icon: {fileID: 2800000, guid: 428163180b674094cbdd689a05044a4b, type: 3}
+  flipMode: 1
+  freeAspect: 0
+  minScale: 0.5
+  maxScale: 3
+  unique: 0

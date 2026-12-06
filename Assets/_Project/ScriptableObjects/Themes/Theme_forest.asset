@@ -1,0 +1,168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28fbdd2468d5f744ebf25cb96a2b3104, type: 3}
+  m_Name: Theme_forest
+  m_EditorClassIdentifier: Assembly-CSharp::MarbleRace.Scenery.TrackTheme
+  id: forest
+  displayName: "Orman Patikas\u0131"
+  skyMaterial: {fileID: 2100000, guid: 60ce98235f4ffa54c8ef5f7e1d173446, type: 2}
+  horizon: {r: 0.74, g: 0.84, b: 0.78, a: 1}
+  fogColor: {r: 0.74, g: 0.84, b: 0.78, a: 1}
+  fogNear: 0.42
+  fogFar: 1.25
+  sunColor: {r: 1, g: 0.95, b: 0.8, a: 1}
+  sunIntensity: 1.05
+  sunEuler: {x: 45, y: -35, z: 0}
+  ambientSky: {r: 0.6, g: 0.72, b: 0.66, a: 1}
+  ambientEquator: {r: 0.45, g: 0.56, b: 0.45, a: 1}
+  ambientGround: {r: 0.3, g: 0.32, b: 0.25, a: 1}
+  ground: {fileID: 2100000, guid: 564ec5f94a506504287d86e027518173, type: 2}
+  water: {fileID: 0}
+  waterFrom: -1
+  stripes: []
+  mountain: {fileID: 2100000, guid: a3728d976ac699c4497d765e5935c9a8, type: 2}
+  mountainCap: {fileID: 0}
+  mountains: 11
+  mountainHeight: {x: 3.5, y: 6.5}
+  cloud: {fileID: 2100000, guid: dcf92641fdf2ed44d965f1bcd1918041, type: 2}
+  clouds: 4
+  decor:
+  - name: pines
+    prefabs:
+    - {fileID: 2201451391885943463, guid: 36963790b72d5274e874337240561c99, type: 3}
+    - {fileID: 4935748290263023963, guid: 1d150483d651bed4e85aae0592b1259e, type: 3}
+    - {fileID: 1290659278874270650, guid: b9b226b9750abb94a90eb32d8bacfc07, type: 3}
+    - {fileID: 2490715335940032848, guid: eaf443766d8e15a4e8fae4823f019bbb, type: 3}
+    - {fileID: 2194338095434951276, guid: a4865ec648fdc684aa2e7a6e1fefd985, type: 3}
+    - {fileID: 8452437710368514684, guid: 4a73276b7cae95747b449473afc7a61a, type: 3}
+    - {fileID: 1801649549007816190, guid: 41e05a94b1baf0d4095901b4f552295d, type: 3}
+    - {fileID: 8666100857772500466, guid: c4ff78304e3736647a484f34d34dcb53, type: 3}
+    - {fileID: 2158081739759504401, guid: 72a5d918fc062d945a7e9e5ac1bce86e, type: 3}
+    - {fileID: 8293964835440295473, guid: 3e3e8f331ffe99b43ab672e676b639a9, type: 3}
+    - {fileID: 2082519141357780587, guid: 863e43efe6fb4dd488476613b781e47f, type: 3}
+    layout: 0
+    density: 0.9
+    scale: {x: 2.2, y: 4.2}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.55
+    castShadows: 1
+  - name: dark
+    prefabs:
+    - {fileID: 7970284039006760419, guid: 190a00c8436a33b47ab20461c682897e, type: 3}
+    - {fileID: 6214362083737531694, guid: 377d4bf62c04a964789dfafa8a8ad3d7, type: 3}
+    - {fileID: 2242277570719733662, guid: 022d7dac491a8c24994caa05ae81026f, type: 3}
+    - {fileID: 6945914001152812059, guid: 8c525668ae87ca0478c7c42a7fc758b8, type: 3}
+    - {fileID: 3351647509712279662, guid: e00a56404a4a65443a6d9d4d64d5a5b9, type: 3}
+    layout: 0
+    density: 0.2
+    scale: {x: 2, y: 3.4}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.6
+    castShadows: 1
+  - name: camp
+    prefabs:
+    - {fileID: 5600001523137425497, guid: f3228e20582e9154881e2d0c63e3119a, type: 3}
+    - {fileID: 4026199469695217980, guid: e623ee11a4d7bbd40a49cd85d4b80e7a, type: 3}
+    - {fileID: 1563333478720412386, guid: 1634a9d8d66250a41b6758b88760ea22, type: 3}
+    layout: 0
+    density: 0.03
+    scale: {x: 0.6, y: 1}
+    depth: {x: 0.05, y: 0.5}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 1.2
+    castShadows: 1
+  - name: logs
+    prefabs:
+    - {fileID: 6365638934033655841, guid: 99a6ea1abcc1a5d49a6f1035a6c0f7dc, type: 3}
+    - {fileID: 5180058847482023530, guid: 331a7ccdbd6fe7c4eb682a7fcdf23a9d, type: 3}
+    - {fileID: 6783649809650943061, guid: e811641f61c5eba45a4820e6c9076854, type: 3}
+    - {fileID: 828404464396355744, guid: 51b96e24a6e0e0d4a9e6df6a99e01e63, type: 3}
+    - {fileID: 5610384086618381975, guid: 3d5b039596509694398ab6d8ebd51be7, type: 3}
+    layout: 0
+    density: 0.15
+    scale: {x: 0.35, y: 0.7}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 1
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.9
+    castShadows: 1
+  - name: mushrooms
+    prefabs:
+    - {fileID: 1268892271688622023, guid: 95c813b94db7f784aaca96bfe9bd52ba, type: 3}
+    - {fileID: 5231796829646654296, guid: ced96a80d5fa9bc418ea47e8961e381b, type: 3}
+    - {fileID: 5996024698687454770, guid: 945d439252da7b74eab71a6c4b26e7f0, type: 3}
+    - {fileID: 4806449314419208031, guid: 351e814e3fa9edd418607dd7627daf9d, type: 3}
+    - {fileID: 7947982992730787959, guid: c7e23a1a67ed03e49b9c25e19e652d70, type: 3}
+    layout: 0
+    density: 0.45
+    scale: {x: 0.25, y: 0.45}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 1
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.5
+    castShadows: 0
+  - name: bushes
+    prefabs:
+    - {fileID: 946774609037621068, guid: de1c5d1373e4b1e4b9b4a2bf7d1465fd, type: 3}
+    - {fileID: 3746940434003896563, guid: 0e9603822fbda25499a22411cf64c5fb, type: 3}
+    - {fileID: 2370818126095757944, guid: 17758ff96d7e9c7408e8e72c155f5286, type: 3}
+    layout: 0
+    density: 0.5
+    scale: {x: 0.5, y: 0.9}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 0
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.8
+    castShadows: 1
+  - name: ferns
+    prefabs:
+    - {fileID: 1160731376282004381, guid: 2c79d4915fcf9db4183709dbe453f86e, type: 3}
+    - {fileID: 4837936717149546948, guid: 7b700231524724a4292cd2f7bdc9d4d8, type: 3}
+    - {fileID: 7732029903033808859, guid: 0adc494a7579f1842bbe53e854ad2a3c, type: 3}
+    layout: 0
+    density: 1.2
+    scale: {x: 0.3, y: 0.5}
+    depth: {x: 0, y: 1}
+    rowGap: 4
+    front: 1
+    onWater: 0
+    randomYaw: 1
+    yaw: 180
+    minSpacing: 0.6
+    castShadows: 0
+  weather: 3
+  weatherMaterial: {fileID: 2100000, guid: c76d46a199e1de143b0a16371800a40f, type: 2}
+  weatherColor: {r: 0.55, g: 0.78, b: 0.3, a: 1}
+  weatherRate: 16
